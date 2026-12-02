@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GEAI4ND 2027 · Special Track at IEEE CBMS 2027 · Rome</title>
+<meta name="description" content="GEAI4ND 2nd Edition – Special Track on Generalizable & Explainable AI for the Care Continuum of Neurodegenerative Diseases at IEEE CBMS 2027, Rome, 23–25 June 2027.">
+<meta property="og:title" content="GEAI4ND 2027 · Special Track at IEEE CBMS 2027">
+<meta property="og:description" content="Generalizable & Explainable AI for the Care Continuum of Neurodegenerative Diseases – 2nd Edition. Rome, 23–25 June 2027. Paper submission: 20 January 2027.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1A233C;
+  --navy-2:#24304F;
+  --blue:#00329B;
+  --teal:#5AC2C6;
+  --teal-ink:#0E5E62;
+  --ink:#282626;
+  --muted:#4A5468;
+  --line:#DDE2EA;
+  --bg-soft:#F4F6F9;
+  --white:#FFFFFF;
+  --radius:4px;
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font-family:"Open Sans",Arial,Helvetica,sans-serif;color:var(--ink);background:var(--white);font-size:16px;line-height:1.65}
+a{color:var(--blue)}
+a:hover{color:var(--navy)}
+img{max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:8px 12px;z-index:100}
+.skip:focus{left:8px}
+
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:#FAFAFA;box-shadow:0 2px 10px rgba(26,35,60,.12)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:64px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
+.brand-mark{width:38px;height:38px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text strong{font-size:17px;font-weight:800;letter-spacing:.02em}
+.brand-text span{font-size:12px;color:var(--muted)}
+.nav{display:flex;flex-wrap:wrap;gap:2px 22px}
+.nav a{color:var(--navy);text-decoration:none;font-size:14px;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-bottom-color:var(--teal)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;color:#fff;overflow:hidden;background-color:#2C3566;
+  background-image:linear-gradient(90deg,rgba(26,35,60,.92) 0%,rgba(26,35,60,.75) 40%,rgba(26,35,60,.15) 70%,rgba(26,35,60,0) 100%),
+    linear-gradient(0deg,rgba(26,35,60,.55) 0%,rgba(26,35,60,0) 35%),
+    url("img/rome-hero.jpg");
+  background-size:150% auto;background-position:0% 40%}
+.hero .btn-primary{background:var(--teal);color:var(--navy)}
+.hero .btn-primary:hover{background:#fff;color:var(--navy)}
+.hero .wrap{position:relative;z-index:2;padding-top:84px;padding-bottom:96px}
+.photo-credit{position:absolute;right:12px;bottom:8px;z-index:2;font-size:11px;color:rgba(255,255,255,.75)}
+.photo-credit a{color:rgba(255,255,255,.85)}
+.hero-kicker{font-size:18px;font-weight:700;letter-spacing:.04em;margin:0 0 18px;text-shadow:0 1px 8px rgba(26,35,60,.35)}
+.hero-edition{display:inline-block;background:var(--teal);color:var(--navy);font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:var(--radius);margin-bottom:16px}
+.hero h1{margin:0;font-weight:400;font-size:clamp(28px,4vw,44px);line-height:1.18;text-shadow:0 2px 14px rgba(26,35,60,.45);max-width:760px}
+.hero h1 b{display:block;font-weight:700}
+.hero-acr{display:block;font-weight:800;letter-spacing:.03em;font-size:1.45em;line-height:1.05;margin-bottom:10px}
+.hero-sub{margin:20px 0 0;font-size:18px;max-width:640px;text-shadow:0 1px 8px rgba(26,35,60,.35)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:var(--radius);font-weight:700;font-size:15px;text-decoration:none}
+.btn-primary{background:var(--navy);color:#fff}
+.btn-primary:hover{background:var(--blue);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.92);color:var(--navy)}
+.btn-ghost:hover{background:#fff;color:var(--blue)}
+
+/* ---------- key facts strip ---------- */
+.facts{background:var(--navy);color:#fff}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.fact{padding:20px 18px;border-left:1px solid rgba(255,255,255,.14)}
+.fact:first-child{border-left:0;padding-left:0}
+.fact small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--teal)}
+.fact strong{font-size:17px;font-weight:700}
+
+/* ---------- sections ---------- */
+section{padding:72px 0}
+section.soft{background:var(--bg-soft)}
+h2{color:var(--navy);font-size:30px;font-weight:700;margin:0 0 8px;line-height:1.25}
+.eyebrow{color:var(--teal-ink);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.1em;margin:0 0 6px}
+.lead{font-size:18px;color:var(--muted);max-width:820px;margin:0 0 28px}
+h3{color:var(--navy);font-size:19px;margin:0 0 8px;line-height:1.3}
+p{margin:0 0 14px}
+
+.two-col{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.panel-navy{background:var(--navy);color:#fff;border:0}
+.panel-navy h3{color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 18px}
+.stat{text-align:left}
+.stat b{display:block;font-size:34px;line-height:1;color:var(--teal);font-weight:800}
+.stat span{font-size:13px;color:#D5DAE6}
+.panel-navy a{color:#fff}
+.panel-navy p{color:#E4E8F0}
+
+/* care continuum */
+.continuum{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:12px}
+.continuum::before{content:"";position:absolute;left:4%;right:4%;top:27px;height:3px;background:linear-gradient(90deg,var(--navy),var(--teal))}
+.stage{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:0 18px 20px}
+.stage-num{position:relative;z-index:1;width:56px;height:56px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;margin:0 0 14px;border:4px solid var(--bg-soft)}
+.stage:nth-child(3) .stage-num{background:#2F6C8A}
+.stage:nth-child(4) .stage-num{background:var(--teal);color:var(--navy)}
+.stage .where{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--teal-ink);margin-bottom:6px}
+.stage p{font-size:14.5px;color:var(--muted);margin:0}
+.axis{display:flex;justify-content:space-between;margin-top:14px;font-size:13px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:.08em}
+.note{margin-top:24px;border-left:0;background:#E6F5F5;border-radius:var(--radius);padding:16px 20px;color:var(--navy)}
+
+/* methods → needs */
+.map{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.map th,.map td{text-align:left;vertical-align:top;padding:14px 18px;border-bottom:1px solid var(--line);font-size:15px}
+.map thead th{background:var(--navy);color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.map td:first-child{font-weight:700;color:var(--navy);width:28%}
+.map td:nth-child(2){width:40%}
+.map td:last-child{color:var(--muted);font-size:14px}
+.map tr:last-child td{border-bottom:0}
+.table-scroll{overflow-x:auto}
+.checklist{margin:28px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}
+.checklist li{position:relative;padding-left:30px}
+.checklist li::before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:var(--teal)}
+.checklist li::after{content:"";position:absolute;left:6px;top:9px;width:6px;height:9px;border:solid var(--navy);border-width:0 2px 2px 0;transform:rotate(45deg)}
+
+/* topics */
+.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.topic{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:var(--radius);padding:20px 22px}
+.topic.new{border-top-color:var(--teal)}
+.topic .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--teal);color:var(--navy);padding:2px 8px;border-radius:3px;margin-left:6px;vertical-align:middle}
+.topic p{font-size:14.5px;color:var(--muted);margin:0}
+.types{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0;padding:0;list-style:none}
+.types li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--navy);font-weight:600}
+
+/* submission */
+.formats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:8px 0 28px}
+.format{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.format b{display:block;font-size:30px;color:var(--blue);line-height:1.1}
+.format span{font-size:14px;color:var(--muted)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 14px 44px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+
+/* dates */
+.dates{background:var(--navy);color:#fff}
+.dates h2{color:#fff}
+.dates .eyebrow{color:var(--teal)}
+.date-list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px}
+.date-list li{display:grid;grid-template-columns:220px 1fr;gap:16px;align-items:center;background:#fff;color:var(--ink);padding:18px 22px;border-radius:2px}
+.date-list time{color:var(--blue);font-weight:700}
+.date-list .label{font-weight:600}
+.date-list li.conf{background:var(--teal)}
+.date-list li.conf time{color:var(--navy)}
+
+/* journal */
+.journal{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.status{display:inline-flex;align-items:center;gap:8px;background:#FFF4E0;color:#7A4A00;border:1px solid #F2D29B;border-radius:999px;padding:6px 14px;font-weight:700;font-size:13px;white-space:nowrap}
+.status::before{content:"";width:9px;height:9px;border-radius:50%;background:#D98A00}
+.journal p:last-child{margin-bottom:0}
+
+/* organizers */
+.people{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.person{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;grid-template-columns:56px 1fr;gap:16px}
+.avatar{position:relative;overflow:hidden;width:56px;height:56px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.person:nth-child(even) .avatar{background:var(--teal);color:var(--navy)}
+.person h3{margin:0}
+.person .aff{font-size:14px;color:var(--teal-ink);font-weight:600;margin:0 0 8px}
+.person p{font-size:14.5px;color:var(--muted);margin:0}
+.pc{columns:2;column-gap:32px;margin:16px 0 0;padding:0;list-style:none}
+.pc li{break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.pc li span{color:var(--muted)}
+
+/* footer */
+.site-footer{background:var(--teal);color:var(--navy);padding:48px 0 24px}
+.footer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.site-footer h4{margin:0 0 10px;font-size:14px;text-transform:uppercase;letter-spacing:.1em}
+.site-footer p,.site-footer li{font-size:14.5px;margin:0 0 4px}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer a{color:var(--navy);font-weight:600}
+.site-footer a:hover{color:#000}
+.fine{margin-top:32px;padding-top:16px;border-top:1px solid rgba(26,35,60,.25);font-size:13px}
+
+/* responsive */
+@media (max-width:960px){
+  .site-header .wrap{flex-direction:column;align-items:flex-start;padding-top:10px;padding-bottom:8px;gap:6px}
+  .nav{gap:2px 16px}
+  .two-col{grid-template-columns:1fr}
+  .continuum{grid-template-columns:1fr 1fr}
+  .continuum::before{display:none}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .fact:nth-child(3){border-left:0;padding-left:0}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  html{scroll-padding-top:0}
+  .site-header{position:static}
+  section{padding:52px 0}
+  .hero .wrap{padding-top:48px;padding-bottom:72px}
+  .hero{background-size:cover;background-position:57% 50%}
+  .continuum,.formats,.people,.checklist{grid-template-columns:1fr}
+  .pc{columns:1}
+  .date-list li{grid-template-columns:1fr;gap:2px}
+  .journal{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stats b{font-size:28px}
+  .axis{display:none}
+  .map thead{position:absolute;left:-9999px}
+  .map,.map tbody,.map tr,.map td{display:block;width:100% !important}
+  .map tr{border-bottom:1px solid var(--line);padding:14px 16px}
+  .map td{border:0;padding:2px 0}
+  .map td:first-child{font-size:16px;margin-bottom:4px}
+  .map td:last-child{margin-top:6px;font-style:italic}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="GEAI4ND 2027 home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="6" fill="#1A233C"/>
+        <path d="M7 26c4 0 4-12 8-12s4 12 8 12 4-8 8-8 2 4 2 4" fill="none" stroke="#5AC2C6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="33" cy="22" r="2.4" fill="#fff"/>
+      </svg>
+      <span class="brand-text"><strong>GEAI4ND 2027</strong><span>Special Track · IEEE CBMS 2027</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#continuum">Care continuum</a>
+      <a href="#methods">Methods &amp; clinical needs</a>
+      <a href="#topics">Topics</a>
+      <a href="#submission">Submission</a>
+      <a href="#dates">Dates</a>
+      <a href="#journal">Journal</a>
+      <a href="#organizers">Organizers</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <p class="hero-kicker">23–25 June 2027 · ROMA</p>
+    <span class="hero-edition">Special Track · 2nd Edition</span>
+    <h1><span class="hero-acr">GEAI4ND</span>
+      Generalizable &amp; Explainable AI
+      <b>for the Care Continuum of Neurodegenerative Diseases</b></h1>
+    <p class="hero-sub">A special track of the 40th IEEE International Symposium on Computer-Based Medical Systems (IEEE CBMS 2027), Università Campus Bio-Medico di Roma, Italy.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#topics">Call for Papers</a>
+      <a class="btn btn-ghost" href="#dates">Important dates</a>
+    </div>
+  </div>
+  <p class="photo-credit">Photo: Ponte Sant’Angelo &amp; St Peter’s at dusk · <a href="https://commons.wikimedia.org/wiki/File:Sant%27Angelo_bridge,_dusk,_Rome,_Italy.jpg">Jebulon, CC0</a></p>
+</div>
+
+<div class="facts">
+  <div class="wrap">
+    <div class="fact"><small>Paper submission</small><strong>20 January 2027</strong></div>
+    <div class="fact"><small>Notification</small><strong>5 March 2027</strong></div>
+    <div class="fact"><small>Camera-ready</small><strong>15 March 2027</strong></div>
+    <div class="fact"><small>Symposium</small><strong>23–25 June 2027 · Rome</strong></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap two-col">
+    <div>
+      <p class="eyebrow">About the special track</p>
+      <h2>Trustworthy AI that follows the patient, from clinic to home</h2>
+      <p>Artificial intelligence and digital biomarkers are creating new opportunities for early detection, stratification, longitudinal assessment and monitoring, and rehabilitation of neurodegenerative diseases, including Parkinson’s disease, Alzheimer’s disease, amyotrophic lateral sclerosis and related conditions. Neuroimaging, physiological signals, speech, movement, and mobile or ambient sensing can connect episodic clinical assessments with observations in daily life.</p>
+      <p>Clinical translation, however, requires more than predictive accuracy. Models must generalize across sites, devices, protocols and populations; handle sparse, noisy and missing modalities; quantify their uncertainty; and provide explanations that clinicians can meaningfully assess.</p>
+      <p>Building on the inaugural edition, the 2nd edition of GEAI4ND connects advances in explainable and robust AI with clinically grounded, reproducible evidence across the <strong>care continuum</strong> — from assessment and monitoring to rehabilitation. Particular attention is given to longitudinal and functional digital phenotyping, foundation and self-supervised models, external validation, and human-centred deployment.</p>
+    </div>
+    <aside class="panel panel-navy" aria-labelledby="prev-title">
+      <h3 id="prev-title">The 1st edition · IEEE CBMS 2026</h3>
+      <div class="stats">
+        <div class="stat"><b>11</b><span>submissions</span></div>
+        <div class="stat"><b>8</b><span>accepted papers</span></div>
+        <div class="stat"><b>2</b><span>focused sessions</span></div>
+      </div>
+      <p>Beyond scientific exchange, the inaugural track helped establish collaborations that have since supported joint research publications and collaborative Marie Skłodowska-Curie Actions (MSCA) proposals. The second edition aims to consolidate this community and extend its international reach.</p>
+      <p><a href="https://geai4nd-cbms2026.conf.uoi.gr/">Visit the 2026 edition website →</a></p>
+    </aside>
+  </div>
+</section>
+
+<!-- CARE CONTINUUM -->
+<section id="continuum" class="soft">
+  <div class="wrap">
+    <p class="eyebrow">Our focus</p>
+    <h2>The care continuum: from assessment and monitoring to rehabilitation</h2>
+    <p class="lead">GEAI4ND is organized around the clinical journey of people living with neurodegenerative diseases. We welcome work at any stage, and especially work that links stages together, for example monitoring that informs therapy, or rehabilitation outcomes measured with validated digital biomarkers.</p>
+    <div class="continuum">
+      <article class="stage">
+        <div class="stage-num">1</div>
+        <span class="where">Clinic · community</span>
+        <h3>Early detection &amp; screening</h3>
+        <p>Prodromal and early signs, risk stratification and referral support from speech, movement, handwriting, ocular and imaging biomarkers.</p>
+      </article>
+      <article class="stage">
+        <div class="stage-num">2</div>
+        <span class="where">Clinic</span>
+        <h3>Assessment &amp; stratification</h3>
+        <p>Objective, interpretable scoring of motor, cognitive and functional status; differential diagnosis and subtype stratification to support clinical decisions.</p>
+      </article>
+      <article class="stage">
+        <div class="stage-num">3</div>
+        <span class="where">Clinic → home</span>
+        <h3>Longitudinal monitoring</h3>
+        <p>Wearable, smartphone and ambient sensing for progression modelling, fluctuations and real-world functional phenotyping between visits.</p>
+      </article>
+      <article class="stage">
+        <div class="stage-num">4</div>
+        <span class="where">Home · rehab centre</span>
+        <h3>Treatment response &amp; rehabilitation</h3>
+        <p>Therapy-response assessment, personalized and home-based rehabilitation, exergames and sensor-based feedback for motor-cognitive training, adherence and outcome tracking.</p>
+      </article>
+    </div>
+    <div class="axis" aria-hidden="true"><span>Clinic</span><span>Home &amp; daily life</span></div>
+  </div>
+</section>
+
+<!-- METHODS -> CLINICAL NEEDS -->
+<section id="methods">
+  <div class="wrap">
+    <p class="eyebrow">How methods meet the clinic</p>
+    <h2>Methodological contributions, connected to clinical needs</h2>
+    <p class="lead">Methodological papers are very welcome — provided they make explicit which clinical need they serve. The table shows how the methodological themes of the track map onto concrete needs along the care continuum.</p>
+    <div class="table-scroll">
+      <table class="map">
+        <thead>
+          <tr><th scope="col">Methodological theme</th><th scope="col">Clinical need it addresses</th><th scope="col">Example question</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Interpretable &amp; trustworthy AI</td><td>Clinicians must be able to check, trust and act on a model’s output, in terms of the signs and scales they already use.</td><td>Can a gait or speech model explain a severity score through clinically recognizable features?</td></tr>
+          <tr><td>Calibration &amp; uncertainty quantification</td><td>Safe triage and referral: knowing when a prediction is reliable and when to defer to a clinician.</td><td>Does the screening model flag uncertain cases for in-person assessment?</td></tr>
+          <tr><td>Generalization, robustness &amp; fairness</td><td>Tools that keep working across hospitals, devices, home settings and patient subgroups.</td><td>Does a model trained in one centre hold up on external cohorts and under-represented groups?</td></tr>
+          <tr><td>Multimodal &amp; longitudinal learning</td><td>Tracking progression and treatment response with incomplete, irregular, real-world data.</td><td>Can home sensor data detect change after a therapy or rehabilitation programme?</td></tr>
+          <tr><td>Data-efficient &amp; privacy-preserving AI</td><td>Small, heterogeneous cohorts and multi-centre data that cannot be pooled.</td><td>Can foundation-model adaptation or federated learning reach clinical-grade performance with few labels?</td></tr>
+          <tr><td>Human-centred deployment &amp; open science</td><td>Workflows acceptable to clinicians, patients and caregivers; reproducible evidence for adoption.</td><td>Is the tool usable at home, and are the data and code available for independent validation?</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 style="margin-top:36px">What we ask of methodological papers</h3>
+    <ul class="checklist">
+      <li>State the target clinical question and the stage of the care continuum addressed.</li>
+      <li>Describe the decision, endpoint or workflow step the method is meant to support.</li>
+      <li>Where possible, evaluate against validated clinical scales or clinically meaningful outcomes.</li>
+      <li>Report cross-site or external validation, or discuss openly why it is not yet possible.</li>
+      <li>Explain how outputs, explanations and uncertainty would be presented to clinicians or patients.</li>
+      <li>Share data, code or protocols where feasible, and report transparently, including negative findings.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- TOPICS -->
+<section id="topics" class="soft">
+  <div class="wrap">
+    <p class="eyebrow">Call for papers</p>
+    <h2>Topics of interest</h2>
+    <p class="lead">We invite original, unpublished contributions on trustworthy AI and digital biomarkers for neurodegenerative disorders. Topics include, but are not limited to:</p>
+    <div class="topics">
+      <article class="topic">
+        <h3>Interpretable and trustworthy AI</h3>
+        <p>Concept-, prototype-, counterfactual- and causality-informed explanations; evaluation of explanations by clinicians; calibration, conformal prediction and uncertainty quantification.</p>
+      </article>
+      <article class="topic">
+        <h3>Generalization and fairness</h3>
+        <p>Cross-site, cross-device and cross-population robustness; domain adaptation; dataset shift; subgroup analysis; multi-centre external validation.</p>
+      </article>
+      <article class="topic">
+        <h3>Digital biomarkers and multimodal sensing</h3>
+        <p>MRI/PET, EEG/ECG/EMG/EDA, speech, handwriting, gait and video-based motion analysis, ocular signals, wearable, smartphone and ambient sensing.</p>
+      </article>
+      <article class="topic">
+        <h3>Multimodal and longitudinal learning</h3>
+        <p>Sensor fusion, incomplete-modality learning, progression modelling, functional and real-world phenotyping.</p>
+      </article>
+      <article class="topic">
+        <h3>AI for treatment response and rehabilitation</h3>
+        <p>Treatment-response assessment; exergames and serious games for motor-cognitive rehabilitation; sensor-based feedback; personalized and adaptive therapy; adherence, engagement and home-based rehabilitation monitoring.</p>
+      </article>
+      <article class="topic">
+        <h3>Data-efficient and privacy-preserving AI</h3>
+        <p>Self-, weak- and semi-supervised learning; foundation-model adaptation; federated learning; label noise; limited clinical annotations.</p>
+      </article>
+      <article class="topic">
+        <h3>Clinical translation and open science</h3>
+        <p>Human-in-the-loop workflows, prospective and home-based studies, clinically meaningful endpoints, benchmark datasets, reproducibility and transparent reporting.</p>
+      </article>
+    </div>
+    <h3 style="margin-top:36px">Types of contribution</h3>
+    <ul class="types">
+      <li>Computational methods</li>
+      <li>Datasets &amp; benchmarks</li>
+      <li>Translational &amp; clinical studies</li>
+      <li>Rigorous negative or neutral findings</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SUBMISSION -->
+<section id="submission">
+  <div class="wrap">
+    <p class="eyebrow">Submission</p>
+    <h2>How to submit</h2>
+    <p class="lead">Submissions follow the official IEEE CBMS 2027 rules and submission platform. Papers must be original, unpublished and written in English, using the <a href="https://www.ieee.org/conferences/publishing/templates.html">IEEE two-column conference template</a> (LaTeX or Word).</p>
+    <div class="formats">
+      <div class="format"><b>6 pages</b><span>Regular papers · full research</span></div>
+      <div class="format"><b>4 pages</b><span>Short papers · work in progress</span></div>
+      <div class="format"><b>2 pages</b><span>Poster papers</span></div>
+    </div>
+    <div class="two-col">
+      <ol class="steps">
+        <li>Prepare your paper with the IEEE conference template and the page limits above.</li>
+        <li>Submit through the official CBMS 2027 submission system, linked from the <a href="https://2027.cbms-conference.org/copia-di-journal-special-issue">CBMS 2027 Submissions page</a> once it opens.</li>
+        <li>Select the special track <strong>“GEAI4ND – Generalizable &amp; Explainable AI for the Care Continuum of Neurodegenerative Diseases”</strong>.</li>
+        <li>If accepted, at least one author must register and present the paper <strong>in person</strong> in Rome.</li>
+      </ol>
+      <div class="panel">
+        <h3>Review criteria</h3>
+        <p style="font-size:15px;color:var(--muted);margin:0">Papers are peer-reviewed by the track co-chairs and Program Committee for originality; technical quality; clinical relevance and explicit link to the care continuum; rigour of evaluation, including generalization; and reproducibility.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DATES -->
+<section id="dates" class="dates">
+  <div class="wrap">
+    <p class="eyebrow">Important dates</p>
+    <h2>Important dates</h2>
+    <ul class="date-list">
+      <li><time datetime="2027-01-20">January 20, 2027</time><span class="label">Paper submission</span></li>
+      <li><time datetime="2027-03-05">March 5, 2027</time><span class="label">Notification of acceptance</span></li>
+      <li><time datetime="2027-03-15">March 15, 2027</time><span class="label">Camera-ready</span></li>
+      <li><time datetime="2027-03-15">March 15, 2027</time><span class="label">Early registration</span></li>
+      <li class="conf"><time datetime="2027-06-23">June 23–25, 2027</time><span class="label">IEEE CBMS 2027 · Università Campus Bio-Medico di Roma</span></li>
+    </ul>
+    <p style="margin-top:18px;color:#D5DAE6;font-size:14px">Dates follow the main conference; please check the <a href="https://2027.cbms-conference.org" style="color:#fff">CBMS 2027 website</a> for any update. We expect two sessions of about 4–5 papers each.</p>
+  </div>
+</section>
+
+<!-- JOURNAL -->
+<section id="journal" class="soft">
+  <div class="wrap">
+    <p class="eyebrow">Follow-up publication</p>
+    <h2>Journal special issue</h2>
+    <div class="journal">
+      <span class="status">Status: under discussion</span>
+      <div>
+        <p>A dedicated special issue in <strong>BMJ Digital Health &amp; AI</strong> is currently under discussion as a follow-up to the track. It is not yet confirmed.</p>
+        <p>If confirmed, authors of selected GEAI4ND papers will be invited to submit substantially extended versions, which will undergo the journal’s own peer review. We will post updates on this page as discussions progress.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ORGANIZERS -->
+<section id="organizers">
+  <div class="wrap">
+    <p class="eyebrow">People</p>
+    <h2>Special track co-chairs</h2>
+    <div class="people" style="margin-top:20px">
+      <article class="person">
+        <div class="avatar" aria-hidden="true">GA<img src="img/amprimo.jpg" alt="" onerror="this.remove()"></div>
+        <div>
+          <h3>Gianluca Amprimo</h3>
+          <p class="aff">Politecnico di Torino, Italy</p>
+          <p>Postdoctoral researcher in Computer Engineering. Human pose estimation, computer vision and machine learning for the quantitative assessment and monitoring of Parkinson’s disease and related disorders; exergame-based motor-cognitive rehabilitation with wearable and camera-based sensing.</p>
+        </div>
+      </article>
+      <article class="person">
+        <div class="avatar" aria-hidden="true">SR<img src="img/relton.jpg" alt="" onerror="this.remove()"></div>
+        <div>
+          <h3>Sam Relton</h3>
+          <p class="aff">University of Leeds, United Kingdom</p>
+          <p>Professor in Health Data Science. Longitudinal analysis and pragmatic deployment of medical devices; video analysis pipelines and prototype medical devices for Parkinson’s disease; deputy lead of an MSCA doctoral network proposal arising from the first GEAI4ND track.</p>
+        </div>
+      </article>
+      <article class="person">
+        <div class="avatar" aria-hidden="true">DW<img src="img/wong.jpg" alt="" onerror="this.remove()"></div>
+        <div>
+          <h3>David Wong</h3>
+          <p class="aff">University of Leeds, United Kingdom</p>
+          <p>Associate Professor, DPhil in biomedical engineering. Computer vision and signal processing to quantify signs of motor function in neurological conditions; ECG analysis and physiological vital-signs monitoring.</p>
+        </div>
+      </article>
+      <article class="person">
+        <div class="avatar" aria-hidden="true">CF<img src="img/ferraris.jpg" alt="" onerror="this.remove()"></div>
+        <div>
+          <h3>Claudia Ferraris</h3>
+          <p class="aff">CNR-IEIIT, Italy</p>
+          <p>Researcher, PhD in Neuroscience. Markerless, computer-vision-based movement analysis; non-invasive characterization of movement disorders; telemedicine and remote monitoring; exergaming for motor and cognitive rehabilitation; AI for psychomotor and physiological signals.</p>
+        </div>
+      </article>
+    </div>
+
+    <h2 style="margin-top:56px">Program Committee</h2>
+    <ul class="pc">
+      <li>Gianluca Amprimo <span>· Politecnico di Torino</span></li>
+      <li>Claudia Ferraris <span>· CNR-IEIIT</span></li>
+      <li>Sam Relton <span>· University of Leeds</span></li>
+      <li>David Wong <span>· University of Leeds</span></li>
+      <li>Gabriella Olmo <span>· Politecnico di Torino</span></li>
+      <li>Irene Rechichi <span>· Politecnico di Torino</span></li>
+      <li>Lorenzo Martini <span>· Politecnico di Torino</span></li>
+      <li>Serena Cerfoglio <span>· Politecnico di Milano</span></li>
+      <li>Weiping Liu <span>· Xiamen University of Technology</span></li>
+      <li>Dario Salvi <span>· Malmö University</span></li>
+      <li>Maitane Martínez Eguíluz <span>· University of the Basque Country (UPV/EHU)</span></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Contact</h4>
+        <!-- TODO: replace with the track chairs' contact e-mail -->
+        <p>Track chairs: <a href="mailto:TRACK-EMAIL@example.org">[track contact e-mail]</a></p>
+        <p>Conference: <a href="mailto:contact@cbms-conference.org">contact@cbms-conference.org</a></p>
+      </div>
+      <div>
+        <h4>Venue</h4>
+        <p>Università Campus Bio-Medico di Roma</p>
+        <p>Via Álvaro del Portillo, 21</p>
+        <p>00128 Roma, Italy</p>
+      </div>
+      <div>
+        <h4>IEEE CBMS 2027</h4>
+        <ul>
+          <li><a href="https://2027.cbms-conference.org">Conference website</a></li>
+          <li><a href="https://2027.cbms-conference.org/call-for-papers">Call for papers</a></li>
+          <li><a href="https://2027.cbms-conference.org/registrations">Registrations</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://www.linkedin.com/company/cbms-conference">CBMS on LinkedIn</a></li>
+          <li><a href="https://geai4nd-cbms2026.conf.uoi.gr/">GEAI4ND 2026 (1st edition)</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">GEAI4ND 2027 · Special Track at the 40th IEEE International Symposium on Computer-Based Medical Systems · Rome, 23–25 June 2027</p>
+  </div>
+</footer>
+</body>
+</html>
